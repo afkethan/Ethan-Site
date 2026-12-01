@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethan Leong</title>
+<meta name="description" content="Ethan Leong, B2B sales and business development in Singapore. Ex Ninja Van and Bosch, founder of Dink'em Club.">
+<meta property="og:title" content="Ethan Leong">
+<meta property="og:description" content="B2B sales and business development in Singapore.">
+<meta name="theme-color" content="#1f4fd8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f4fd8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EEL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE bright, warm, professional personal brand
+   IDEA a polished studio site for one person: story first, CV last
+   PICTURE portrait card in a soft sky panel, with small floating detail cards
+   COLOUR white ground, slate ink, one confident blue, pale sky tint, a touch of green for status
+   TYPE Plus Jakarta Sans, weight and size do the work
+   LAYOUT hero panel, statement, work cards in a 2x2 grid, method row, compact timeline, contact panel */
+:root{color-scheme:light;--bg:#ffffff;--ink:#18212f;--soft:#5f6b7a;--faint:#98a2b3;--rule:#e8ecf2;--blue:#1f4fd8;--blue2:#1740b3;--sky:#eef3ff;--sky2:#dfe8ff;--green:#12b76a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(5vw,18px)}
+h1,h2,h3{margin:0;letter-spacing:-.025em;font-weight:700}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.1;text-wrap:balance}
+p{margin:0 0 16px}
+.label{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--blue);margin-bottom:14px}
+.label::before{content:"";width:18px;height:2px;background:var(--blue);border-radius:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.scrolled{border-color:var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+.mono{width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:13px;letter-spacing:.02em}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;color:var(--soft);padding:6px 0;position:relative}
+.links a:not(.pill)::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.links a:not(.pill):hover{color:var(--ink)}
+.links a:not(.pill):hover::after{transform:scaleX(1)}
+.pill{background:var(--ink);color:#fff!important;padding:9px 16px!important;border-radius:99px}
+.pill:hover{background:var(--blue)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font-size:16px;font-weight:600;text-decoration:none;border:1.5px solid var(--rule);background:#fff;color:var(--ink);transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(24,33,47,.35)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue2)}
+.btn svg{width:18px;height:18px;transition:transform .15s}
+.btn:hover svg{transform:translateX(3px)}
+
+/* hero */
+.hero{padding-top:20px}
+.panel{position:relative;background:linear-gradient(160deg,var(--sky) 0%,#f7f9ff 55%,#ffffff 100%);border:1px solid var(--sky2);border-radius:28px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center;overflow:hidden}
+.panel::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--sky2) 1.2px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 40%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent 40%,#000 100%);pointer-events:none}
+.panel>*{position:relative}
+.status{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--rule);border-radius:99px;padding:7px 14px 7px 10px;font-size:14px;font-weight:600;box-shadow:0 4px 14px -8px rgba(24,33,47,.25)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(18,183,106,.5)}
+h1{font-size:clamp(40px,5.6vw,66px);line-height:1.02;letter-spacing:-.035em;margin:22px 0 0;text-wrap:balance}
+.intro{font-size:clamp(18px,2vw,20px);color:var(--soft);max-width:38ch;margin:20px 0 0;line-height:1.55}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.portrait{position:relative;justify-self:center;width:min(100%,340px)}
+.frame{border-radius:24px;overflow:hidden;background:#dfe8ff;aspect-ratio:4/5;box-shadow:0 30px 60px -30px rgba(31,79,216,.45);transform:rotate(1.5deg)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.float{position:absolute;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:12px 14px;box-shadow:0 16px 32px -18px rgba(24,33,47,.35);font-size:14px;line-height:1.35}
+.float b{display:block;font-size:20px;letter-spacing:-.02em}
+.float span{color:var(--soft)}
+.f1{right:-26px;bottom:42px}
+.f2{left:-26px;top:28px;display:flex;align-items:center;gap:10px}
+.f2 i{width:34px;height:34px;border-radius:10px;background:var(--sky);display:grid;place-items:center;color:var(--blue)}
+.f2 svg{width:18px;height:18px}
+
+/* logos row */
+.trust{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 32px;padding-block:34px;color:var(--faint);font-weight:600;font-size:15px}
+.trust span:first-child{color:var(--soft);font-weight:500}
+.trust b{font-weight:700;color:#a3acba;font-size:17px;letter-spacing:-.01em}
+
+/* statement */
+.band{padding-block:clamp(56px,8vw,104px)}
+.statement{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 64px;border-top:1px solid var(--rule)}
+.big{font-size:clamp(22px,2.7vw,30px);line-height:1.45;letter-spacing:-.015em;font-weight:500;margin:0 0 24px;max-width:34ch}
+.apic{margin:8px 0 0;max-width:280px}
+.apic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;transform:rotate(-2deg);box-shadow:0 24px 40px -24px rgba(24,33,47,.45);transition:transform .3s}
+.apic:hover img{transform:rotate(0)}
+.apic figcaption{font-size:14px;color:var(--soft);margin-top:40px}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--blue);z-index:20;transition:width .1s linear}
+.links a.on{color:var(--ink)}
+.links a.on::after{transform:scaleX(1)}
+.apic{position:relative}
+.stack{position:relative}
+.apic .mini{position:absolute;width:46%;aspect-ratio:auto;right:-34px;bottom:-22px;border:5px solid #fff;border-radius:14px;transform:rotate(5deg);box-shadow:0 18px 30px -16px rgba(24,33,47,.5)}
+.apic:hover .mini{transform:rotate(2deg)}
+.apic .mini2{right:auto;left:-26px;bottom:auto;top:-30px;width:40%;transform:rotate(-6deg);z-index:2}
+.apic:hover .mini2{transform:rotate(-3deg)}
+.apic figcaption small{display:block;font-size:13px;color:var(--faint);margin-top:2px}
+.apic{margin-top:44px}
+.web{background:var(--sky);border-block:1px solid var(--sky2)}
+.webgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.webp{color:var(--soft);margin:16px 0 24px;max-width:52ch}
+.offers{display:grid;gap:10px;margin-bottom:28px}
+.offers>div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
+.offers .ico{grid-row:span 2;width:40px;height:40px;border-radius:12px}
+.offers .ico svg{width:20px;height:20px}
+.offers b{font-size:16px}
+.offers span:not(.ico){color:var(--soft);font-size:14px;line-height:1.45}
+.browser{position:relative;background:#fff;border:1px solid var(--sky2);border-radius:18px;box-shadow:0 40px 70px -40px rgba(31,79,216,.45);overflow:hidden;transform:rotate(-1.5deg)}
+.bar{display:flex;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid var(--rule);background:#fafbfd}
+.bar i{width:10px;height:10px;border-radius:50%;background:#e4e7ec}
+.bar i:first-child{background:#ff6b5f}.bar i:nth-child(2){background:#ffc23d}.bar i:nth-child(3){background:#2bc840}
+.bar span{margin-left:10px;flex:1;background:#fff;border:1px solid var(--rule);border-radius:8px;font-size:13px;color:var(--soft);padding:3px 10px}
+.page{padding:18px;display:grid;gap:16px}
+.mrow1{display:flex;align-items:center;gap:10px}
+.mlogo{width:22px;height:22px;border-radius:7px;background:var(--blue)}
+.mnav{flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#e8ecf2 0 30%,transparent 30% 36%,#e8ecf2 36% 60%,transparent 60%)}
+.mpill{width:54px;height:20px;border-radius:99px;background:var(--ink)}
+.mhero{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;background:var(--sky);border-radius:14px;padding:16px;align-items:center}
+.ml{display:block;height:12px;border-radius:6px;background:var(--ink);margin-bottom:8px}
+.ml.thin{height:7px;background:#c7cfdb;margin-top:12px}
+.w90{width:90%}.w70{width:70%}.w50{width:55%}
+.mbtn{display:block;width:72px;height:22px;border-radius:8px;background:var(--blue);margin-top:14px}
+.mimg{aspect-ratio:4/5;border-radius:10px;background:linear-gradient(160deg,#b9c9f5,#7f9bea)}
+.mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mcards span{height:56px;border:1px solid var(--rule);border-radius:10px;background:linear-gradient(#fff 0 60%,#f3f5f9 60%)}
+.cursor{position:absolute;width:26px;left:58%;top:62%}
+.totop{color:var(--soft);text-decoration:none}
+.totop:hover{color:var(--blue)}
+.sub{color:var(--soft);max-width:60ch}
+
+/* work cards */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.head p{color:var(--soft);max-width:44ch;margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{position:relative;border:1px solid var(--rule);border-radius:22px;padding:28px;background:#fff;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(24,33,47,.35);border-color:var(--sky2)}
+.card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--sky);color:var(--blue);display:grid;place-items:center}
+.ico svg{width:22px;height:22px}
+.tag{font-size:13px;font-weight:600;color:var(--soft);background:#f5f7fa;border-radius:99px;padding:5px 11px;white-space:nowrap}
+.card h3{font-size:22px;line-height:1.25;margin-bottom:10px}
+.card p{color:var(--soft);margin:0}
+.card .fig{margin-top:auto;padding-top:24px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;border-top:1px dashed var(--rule)}
+.card p{margin-bottom:24px!important}
+.card .fig b{white-space:nowrap;font-size:30px;letter-spacing:-.03em;color:var(--blue)}
+.card .fig span{font-size:14px;color:var(--soft)}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding:14px;align-items:stretch}
+.shot{border-radius:16px;overflow:hidden;background:var(--sky);min-height:240px;max-height:340px}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:35% 40%;transition:transform .6s}
+.card.wide:hover .shot img{transform:scale(1.03)}
+.card.wide.rev{grid-template-columns:minmax(0,1fr) minmax(0,320px)}
+.card.wide.rev .shot{order:2}
+.card.wide.rev .wbody{padding:16px 0 16px 16px}
+.card.row{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 48px;align-items:end}
+.card.row .top{grid-column:1/-1;margin-bottom:8px}
+.card.row p{margin-bottom:0!important}
+.card.row h3,.card.row p{grid-column:1}
+.card.row .fig{grid-column:2;grid-row:2/4;align-self:end}
+.card.row{padding-bottom:28px}
+.card.row .fig{border-top:0;padding-top:0;flex-direction:column;align-items:flex-end;gap:2px}
+.card.gallery{grid-column:1/-1}
+.ghead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 48px;align-items:end;margin-bottom:24px}
+.ghead p{margin-bottom:0!important;max-width:62ch}
+.ghead .fig{border-top:0;padding-top:0;flex-direction:column;align-items:flex-end;gap:2px;margin:0}
+.grid4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grid4 figure{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:3/4;background:var(--sky)}
+.grid4 img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid4 figure:hover img{transform:scale(1.04)}
+.igp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);align-items:stretch;gap:12px;margin-top:12px}
+.bprof{background:var(--sky);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.bid{display:flex;align-items:center;gap:14px}
+.bid img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--sky2)}
+.bid b{display:block;font-size:17px}
+.bid span{color:var(--soft);font-size:15px}
+.bstats{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:16px;border-block:1px solid var(--sky2);padding-block:14px}
+.bstats b{display:block;font-size:20px;letter-spacing:-.02em;line-height:1.2}
+.bstats span{font-size:13px;color:var(--soft)}
+.bnote{margin:0;color:var(--soft);font-size:15px}
+.bprof .btn{align-self:flex-start;margin-top:auto;background:#fff}
+.bposts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bposts figure{margin:0;border-radius:14px;overflow:hidden;min-height:260px;background:var(--sky)}
+.bposts img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.bposts figure:hover img{transform:scale(1.04)}
+.wbody{display:flex;flex-direction:column;padding:16px 16px 16px 0}
+.wbody h3{font-size:clamp(22px,2.4vw,28px)}
+.card.feature{background:linear-gradient(160deg,var(--blue) 0%,#2a5ff0 100%);border-color:var(--blue);color:#fff}
+.card.feature p,.card.feature .fig span{color:rgba(255,255,255,.8)}
+.card.feature .ico{background:rgba(255,255,255,.16);color:#fff}
+.card.feature .tag{background:rgba(255,255,255,.16);color:#fff}
+.card.feature .fig{border-color:rgba(255,255,255,.25)}
+.card.feature .fig b{color:#fff}
+
+/* method */
+.method{background:#f7f9fc;border-block:1px solid var(--rule)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--rule);border-radius:20px;padding:26px;position:relative}
+.step .n{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--sky2);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:15px;margin-bottom:18px;background:var(--sky)}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{color:var(--soft);margin:0;font-size:16px}
+
+/* timeline */
+.time{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 64px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.rows li:first-child{padding-top:0}
+.rows strong{font-size:17px}
+.rows .org{color:var(--soft);font-size:15px;grid-column:1}
+.rows time{color:var(--faint);font-size:14px;white-space:nowrap;grid-row:1;grid-column:2;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;margin-left:8px;font-size:12px;font-weight:600;color:var(--green);background:#e9f8f0;border-radius:99px;padding:2px 9px;vertical-align:2px}
+
+/* contact */
+.contact{padding-bottom:32px}
+.cpanel{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end;position:relative;overflow:hidden}
+.cpanel::after{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(31,79,216,.55),transparent 65%);pointer-events:none}
+.cpanel>*{position:relative;z-index:1}
+.cpanel h2{font-size:clamp(34px,5vw,56px)}
+.cpanel p{color:rgba(255,255,255,.7);margin:16px 0 0;max-width:40ch}
+.mailbox{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px}
+.mailbox small{display:block;color:rgba(255,255,255,.6);font-size:13px;margin-bottom:4px}
+.mailbox .addr{font-size:clamp(17px,2vw,20px);font-weight:600;overflow-wrap:anywhere}
+.mrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mrow .btn{min-height:44px;font-size:15px;border-color:rgba(255,255,255,.2);background:transparent;color:#fff}
+.mrow .btn.primary{background:#fff;color:var(--ink);border-color:#fff}
+footer{padding-block:24px 40px;color:var(--faint);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
+.clock{font-variant-numeric:tabular-nums}
+
+@media(max-width:900px){
+.panel{grid-template-columns:minmax(0,1fr)}
+.portrait{width:min(78%,320px)}
+.steps{grid-template-columns:minmax(0,1fr)}
+.statement,.time{grid-template-columns:minmax(0,1fr)}
+.webgrid{grid-template-columns:minmax(0,1fr)}
+.browser{max-width:520px}
+.apic .mini{right:-70px;bottom:-22px}
+.apic .mini2{left:auto;right:-60px;top:-24px}
+
+.apic{max-width:220px}
+.cpanel{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:680px){
+.cards{grid-template-columns:minmax(0,1fr)}
+.card.wide,.card.wide.rev{grid-template-columns:minmax(0,1fr)}
+.card.row,.ghead{grid-template-columns:minmax(0,1fr)}
+.card.row .fig{grid-column:1;grid-row:auto}
+.card.row .fig,.ghead .fig{align-items:flex-start;border-top:1px dashed var(--rule);padding-top:18px;margin-top:8px}
+.grid4{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.grid4 figure{border-radius:10px}
+.igp{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:8px}
+.bposts{gap:6px}
+.bposts figure{border-radius:10px;min-height:0;aspect-ratio:4/5}
+.bstats b{font-size:17px}
+.card.wide.rev .shot{order:0}
+.card.wide.rev .wbody{padding:6px 12px 14px}
+.wbody{padding:6px 12px 14px}
+.shot{aspect-ratio:16/10;min-height:0;max-width:340px}
+.links a:not(.pill){display:none}
+.f1{right:-12px}.f2{left:-12px}
+.trust{justify-content:flex-start}
+}
+@media(prefers-reduced-motion:no-preference){
+.dot{animation:pulse 2s infinite}
+.cursor{animation:hover 4s ease-in-out infinite}
+@keyframes hover{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,-46px)}}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(18,183,106,0)}100%{box-shadow:0 0 0 0 rgba(18,183,106,0)}}
+.panel>div:first-child>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.panel>div:first-child>*:nth-child(2){animation-delay:.06s}
+.panel>div:first-child>*:nth-child(3){animation-delay:.12s}
+.panel>div:first-child>*:nth-child(4){animation-delay:.18s}
+.portrait{animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mono">EL</span>Ethan Leong</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#approach">Approach</a>
+      <a href="#websites">Websites</a>
+      <a class="pill" href="#contact">Let's talk</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <div class="panel">
+    <div>
+      <span class="status"><span class="dot"></span>Open to sales and BD roles</span>
+      <h1>I help businesses win customers.</h1>
+      <p class="intro">Singapore-based B2B sales and business development, shaped by a Master's in Business Psychology and a brand I built myself.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="https://www.linkedin.com/in/ethan-leong-472486229" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="frame"><img alt="Ethan Leong with Mount Fuji behind him" src="images/ethan-leong-with-mount-fuji-behind-him.jpg"></div>
+      <div class="float f1"><b>$10k+</b><span>peak sales day</span></div>
+      <div class="float f2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><span><b style="font-size:15px">Singapore</b>SGT, UTC+8</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap trust">
+  <span>Experience with</span>
+  <b>Ninja Van</b><b>Bosch</b><b>MST Golf</b><b>James Cook University</b>
+</div>
+
+<section class="wrap" id="about" style="padding-bottom:clamp(56px,8vw,104px)">
+  <div class="statement" style="padding-top:clamp(40px,6vw,72px)">
+    <div class="aside"><span class="label">About</span><figure class="apic"><div class="stack"><img alt="Ethan smiling on a road through flower fields" src="images/ethan-smiling-on-a-road-through-flower-f.jpg"><img class="mini mini2" alt="Ethan boxing at Spartans Boxing Club" src="images/ethan-boxing-at-spartans-boxing-club.jpg"><img class="mini" alt="Ethan mid golf swing on a fairway" src="images/ethan-mid-golf-swing-on-a-fairway.jpg"></div><figcaption>Off the clock: travel, golf and boxing<small>Boxing photo by Radek Pilat</small></figcaption></figure></div>
+    <div>
+      <p class="big">I studied why people buy before I ever made a cold call. Now I use it to listen better, ask sharper questions and close with trust.</p>
+      <p class="sub">Most recently I acquired D2C frozen and chilled food sellers for NinjaCold, Ninja Van's cold chain arm, prospecting through Shopee, TikTok Shop, Instagram and door-knocking, and owning each deal through to pricing and close. Before that I sold on the floor at MST Golf and ran team workshops at Bosch Business Innovations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="work" style="padding-bottom:clamp(56px,8vw,104px)">
+  <div class="head">
+    <div><span class="label">Selected work</span><h2>What I've done so far</h2></div>
+    <p>A few chapters that shaped how I sell and build.</p>
+  </div>
+  <div class="cards">
+    <article class="card wide">
+      <div class="shot"><img alt="Ethan at a Ninja Van event, holding a parcel beside the Ninja Van banner" src="images/ethan-at-a-ninja-van-event-holding-a-par.jpg"></div>
+      <div class="wbody">
+        <div class="top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="7" width="14" height="10" rx="1.5"/><path d="M15 10h4l3 3v4h-7"/><circle cx="6" cy="18.5" r="1.8"/><circle cx="18" cy="18.5" r="1.8"/></svg></span><span class="tag">Ninja Van, 2026</span></div>
+        <h3>Building cold chain pipeline from the ground up</h3>
+        <p>Prospected and closed D2C frozen, chilled, seafood and pet food sellers for NinjaCold, Ninja Van's cold chain arm. Found leads on Shopee, TikTok Shop and Instagram, knocked on doors, and owned each deal from first contact to pricing and close.</p>
+        <div class="fig"><b>11 months</b><span>at Ninja Van, promoted to BD Associate after 6</span></div>
+      </div>
+    </article>
+    <article class="card wide rev">
+      <div class="shot"><img alt="Ethan with his manager at Bosch Business Innovations" src="images/ethan-with-his-manager-at-bosch-business.jpg" style="object-position:50% 45%"></div>
+      <div class="wbody">
+        <div class="top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg></span><span class="tag">Bosch, 2025</span></div>
+        <h3>Helping teams work better together</h3>
+        <p>Designed team development processes and ran cross-functional workshops with start-ups and industry leaders at Bosch Business Innovations.</p>
+        <div class="fig"><b>6 months</b><span>Team and Culture Development</span></div>
+      </div>
+    </article>
+    <article class="card wide">
+      <div class="shot"><img alt="Ethan putting on a golf green" src="images/ethan-putting-on-a-golf-green.jpg" style="object-position:50% 30%"></div>
+      <div class="wbody">
+        <div class="top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="tag">MST Golf, 2025</span></div>
+        <h3>Consultative selling on a busy retail floor</h3>
+        <p>A golfer myself, I could talk shop with customers on their game and gear. Turned walk-ins into buyers in a target-driven, high-rejection setting by listening first and recommending second.</p>
+        <div class="fig"><b>$10,000+</b><span>on peak sales days</span></div>
+      </div>
+    </article>
+    
+    
+  
+    <article class="card gallery">
+      <div class="ghead">
+        <div>
+          <div class="top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l-5 3 2 4 2-1v12h10V9l2 1 2-4-5-3c-.5 1.7-2 3-4 3S8.5 4.7 8 3z"/></svg></span><span class="tag">Dink'em Club, 2025</span></div>
+          <h3>Founding a pickleball apparel brand</h3>
+          <p>Started Dink'em Club, a DTC pickleball apparel brand, and ran it end to end: product, pricing, the shoot, website, acquisition, fulfilment and retention. Currently on pause.</p>
+        </div>
+        <div class="fig"><b>End to end</b><span>from idea to orders shipped</span></div>
+      </div>
+      <div class="grid4"><figure><img loading="lazy" alt="Dink'em Club tees on a rack at a pickleball court" src="images/dink-em-club-tees-on-a-rack-at-a-pickleb.jpg"></figure><figure><img loading="lazy" alt="Back of the Sunday Pickleball Club tee" src="images/back-of-the-sunday-pickleball-club-tee.jpg"></figure><figure><img loading="lazy" alt="Behind the scenes at a Dink'em Club shoot" src="images/behind-the-scenes-at-a-dink-em-club-shoo.jpg"></figure></div>
+      <div class="igp">
+        <div class="bprof">
+          <div class="bid"><img src="images/dink-em-club-logo.jpg" alt="Dink'em Club logo"><div><b>@dinkemclub</b><span>Dink Different. Dink'em.</span></div></div>
+          <div class="bstats"><div><b>242</b><span>followers</span></div><div><b>7</b><span>posts</span></div><div><b>SIM Taekwondo, Arté</b><span>brand partners</span></div></div>
+                    <a class="btn" href="https://www.instagram.com/dinkemclub/" target="_blank" rel="noopener">View on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div class="bposts"><figure><img loading="lazy" alt="Dink'em Club Christmas sale post" src="images/dink-em-club-christmas-sale-post.jpg"></figure><figure><img loading="lazy" alt="Dink'em Club x SIM Taekwondo voucher drop post" src="images/dink-em-club-x-sim-taekwondo-voucher-dro.jpg"></figure><figure><img loading="lazy" alt="Dink'em Club brand definition post" src="images/dink-em-club-brand-definition-post.jpg"></figure></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="method band" id="approach">
+  <div class="wrap">
+    <span class="label">Approach</span>
+    <h2>How I work with customers</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Listen first</h3><p>Understand the business, the pressure points and who really makes the call before pitching anything.</p></div>
+      <div class="step"><div class="n">2</div><h3>Find the real need</h3><p>Use good questions to get past the surface problem to what's actually costing them time or money.</p></div>
+      <div class="step"><div class="n">3</div><h3>Close with trust</h3><p>Recommend only what fits, keep promises simple and stay reachable after the deal is signed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="web band" id="websites">
+  <div class="wrap webgrid">
+    <div>
+      <span class="label">Also building</span>
+      <h2>Websites for small businesses</h2>
+      <p class="webp">I built and ran the online store for my own brand, Dink'em Club, and designed, wrote and coded this site with AI. Next up, I'm opening a few spots for local businesses that need a site that actually brings in customers.</p>
+      <div class="offers">
+        <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span><b>Landing pages</b><span>One page that explains what you do and gets people to call</span></div>
+        <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span><b>Bookings and enquiries</b><span>Forms and WhatsApp buttons that turn visits into leads</span></div>
+        <div><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg></span><b>Simple online stores</b><span>Sell a small range of products without the headache</span></div>
+      </div>
+      <a class="btn primary" href="#contact">Need a site? Let's talk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="browser" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i><span>yourbusiness.sg</span></div>
+      <div class="page">
+        <div class="mrow1"><span class="mlogo"></span><span class="mnav"></span><span class="mpill"></span></div>
+        <div class="mhero"><div><span class="ml w90"></span><span class="ml w70"></span><span class="ml w50 thin"></span><span class="mbtn"></span></div><div class="mimg"></div></div>
+        <div class="mcards"><span></span><span></span><span></span></div>
+      </div>
+      <div class="cursor"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="#18212f" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <div class="time">
+    <div><span class="label">Experience</span><h2>Where I've been</h2></div>
+    <ul class="rows">
+      <li><strong>Business Development Associate<span class="chip">Promoted</span></strong><time>Aug to Dec 2026</time><span class="org">Ninja Van, NinjaCold</span></li>
+      <li><strong>Sales Development Representative</strong><time>Feb to Aug 2026</time><span class="org">Ninja Van, NinjaCold</span></li>
+      <li><strong>Sales Associate</strong><time>Sep to Nov 2025</time><span class="org">MST Golf</span></li>
+      <li><strong>Team and Culture Development Intern</strong><time>Jan to Jul 2025</time><span class="org">Bosch Business Innovations</span></li>
+      <li><strong>Master in Psychology, Business Psychology</strong><time>2024 to 2025</time><span class="org">James Cook University Singapore</span></li>
+      <li><strong>Bachelor of Psychological Science</strong><time>2021 to 2024</time><span class="org">James Cook University Singapore</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact wrap" id="contact">
+  <div class="cpanel">
+    <div>
+      <h2>Let's talk.</h2>
+      <p>Hiring for sales or BD, or just want to connect? Email is the quickest way to reach me.</p>
+    </div>
+    <div class="mailbox">
+      <small>Email</small>
+      <div class="addr" id="addr">ethanleong.hz@gmail.com</div>
+      <div class="mrow">
+        <button class="btn primary" id="copy" type="button">Copy email</button>
+        <a class="btn" href="mailto:ethanleong.hz@gmail.com">Send email</a>
+        <a class="btn" href="https://www.linkedin.com/in/ethan-leong-472486229" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Ethan Leong. Designed and built by me, with AI.</span><span>Singapore, <span class="clock" id="clock">local time</span></span><a class="totop" href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>8);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+const prog=document.getElementById('prog');
+const onProg=()=>{const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;prog.style.width=(m>0?h.scrollTop/m*100:0)+'%'};
+window.addEventListener('scroll',onProg,{passive:true});onProg();
+const navLinks=[...document.querySelectorAll('.links a:not(.pill)')];
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});
+['about','work','approach','websites'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)})}
+const clock=document.getElementById('clock');
+const tick=()=>{try{clock.textContent=new Intl.DateTimeFormat('en-SG',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Singapore'}).format(new Date())}catch(e){}};
+tick();setInterval(tick,30000);
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('ethanleong.hz@gmail.com');btn.textContent='Copied';}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('addr'));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected';}
+  setTimeout(()=>btn.textContent='Copy email',1800);
+});
+}
+</script>
+</body>
+</html>
